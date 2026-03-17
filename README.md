@@ -3,6 +3,7 @@
 A modern, fullstack web application to effortlessly search and view high-resolution Discord Avatars and Profiles using simple User IDs.
 
 ![Discord Profile LookUp App Showcase](screenshots/preview.png)
+![Discord Profile LookUp App Showcase](screenshots/preview1.png)
 
 ## 🌟 Features
 - **Glassmorphism UI**: Beautiful, dark neon-themed aesthetic powered by Tailwind CSS.
